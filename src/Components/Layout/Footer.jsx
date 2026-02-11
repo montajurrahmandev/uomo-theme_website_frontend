@@ -25,7 +25,11 @@ const Footer = () => {
     <>
       <div className="bg-[#E4E4E4] w-full ">
         <Container>
-          <Flex className={"justify-between items-start py-24"}>
+          <Flex
+            className={
+              "justify-between items-start py-16 md:py-24 flex-col md:flex-row gap-y-10"
+            }
+          >
             <div className="">
               <Image imgSrc={Logo} className="pb-11" />
               <div className="text-[14px] text-menuColor gap-y-2 grid">
@@ -55,13 +59,14 @@ const Footer = () => {
                 <FaPinterest />
               </Flex>
             </div>
+
             <div className="">
               <Heading
-                className="text-[18px] font-medium pb-11"
+                className="text-[18px] font-medium pb-6 md:pb-11"
                 text={"COMPANY"}
                 as={"h4"}
               />
-              <ul className="gap-y-6 grid text-[14px] text-menuColor">
+              <ul className="gap-y-3 md:gap-y-6 grid text-[14px] text-menuColor">
                 <li> About Us</li>
                 <li>Careers</li>
                 <li>Affiliates</li>
@@ -71,11 +76,11 @@ const Footer = () => {
             </div>
             <div className="">
               <Heading
-                className="text-[18px] font-medium pb-11"
+                className="text-[18px] font-medium pb-6 md:pb-11"
                 text={"SHOP"}
                 as={"h4"}
               />
-              <ul className="gap-y-6 grid text-[14px] text-menuColor">
+              <ul className="gap-y-3 md:gap-y-6 grid text-[14px] text-menuColor">
                 <li> New Arrivals</li>
                 <li>Accessories</li>
                 <li>Men</li>
@@ -83,13 +88,14 @@ const Footer = () => {
                 <li>Shop All</li>
               </ul>
             </div>
+
             <div className="">
               <Heading
-                className="text-[18px] font-medium pb-11"
+                className="text-[18px] font-medium pb-6 md:pb-11"
                 text={"HELP"}
                 as={"h4"}
               />
-              <ul className="gap-y-6 grid text-[14px] text-menuColor">
+              <ul className="gap-y-3 md:gap-y-6 grid text-[14px] text-menuColor">
                 <li> Customer Service</li>
                 <li>My Account</li>
                 <li>Find a Store</li>
@@ -100,7 +106,7 @@ const Footer = () => {
             </div>
             <div className="">
               <Heading
-                className="text-[18px] font-medium pb-11"
+                className="text-[18px] font-medium pb-6 md:pb-11"
                 text={"SUBSCRIBE"}
                 as={"h4"}
               />
@@ -135,18 +141,16 @@ const Footer = () => {
             </div>
           </Flex>
           <br className="text-amber-400 w-full h-1" />
-          <Flex className={"text-menuColor text-[14px] justify-between py-8"}>
-          
-              <Heading text="©2020 Uomo" as="h5" />
-          
-            
-              <p className="flex gap-x-3 items-center">
-                <span className="text-[#767676]">Language </span>
-                United Kingdom <FaGripLinesVertical /> English <FaAngleUp className="text-[18px]"/>
-                <span className="text-[#767676]">Currency</span>
-                $ USD <FaAngleUp className="text-[18px]"/>
-              </p>
-            
+          <Flex className={"text-menuColor text-[14px] justify-between py-4 md:py-8"}>
+            <Heading text="©2020 Uomo" as="h5" />
+
+            <p className="flex gap-x-1 md:gap-x-3 items-center">
+              <span className="text-[#767676]">Language </span>
+              United Kingdom <FaGripLinesVertical /> English{" "}
+              <FaAngleUp className="text-[18px]" />
+              <span className="text-[#767676]">Currency</span>
+              $ USD <FaAngleUp className="text-[18px]" />
+            </p>
           </Flex>
         </Container>
       </div>
